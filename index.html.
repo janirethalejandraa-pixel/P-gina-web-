@@ -1,10 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <title>Mi Página Web</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TITULO DE MI PAGINA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            /* Fondo oscuro para resaltar el texto */
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), 
+                        url('https://images.unsplash.com/photo-1518655061766-48f2592d99ff?q=80&w=1000') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            height: 100vh;
+        }
+
+        /* Menú de navegación */
+        nav {
+            background-color: rgba(0, 0, 0, 0.85);
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Contenido principal */
+        .contenido {
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: calc(100vh - 60px);
+        }
+
+        /* Título grande con brillo azul */
+        h1 {
+            color: #00e5ff;
+            font-size: 42px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px #00e5ff, 0 0 20px #00e5ff;
+            line-height: 1.2;
+        }
+
+        /* Párrafo descriptivo */
+        p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+            color: #ffffff;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hola Mundo</h1>
-    <p>Esta es mi primera página web.</p>
+
+    <nav>
+        <a href="#">BOTON 1</a>
+        <a href="#">BOTON 2</a>
+        <a href="#">BOTON 3</a>
+    </nav>
+
+    <div class="contenido">
+        <h1>TITULO DE TU TEMA</h1>
+        <p>Escribe aquí la descripción o la introducción de tu proyecto escolar. Puedes explicar de qué se trata y qué van a encontrar en esta página web.</p>
+    </div>
+
 </body>
 </html>
